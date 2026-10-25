@@ -123,7 +123,11 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="lab3.cpp" />
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="marker_sync.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="marker_sync.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

@@ -1,13 +1,18 @@
 # Visual Studio
 .vs/
 x64/
+x86/
 Debug/
 Release/
+out/
 *.user
 *.suo
 *.ipch
 *.pch
 *.vcxproj.user
+*.db
+*.opendb
+*.VC.db
 
 # Build artifacts
 *.obj
@@ -19,9 +24,11 @@ Release/
 *.lastbuildstate
 *.log
 
+# NuGet Packages
+**/packages/*
+!**/packages/build/
+packages/
+
 # OS
 .DS_Store
 Thumbs.db
-
-out/
-.vs/
